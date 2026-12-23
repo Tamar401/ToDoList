@@ -28,3 +28,9 @@ ToDoClient/yarn-error.log*
 # Environment files
 .env
 !my.env.example
+
+# IDE
+.vs/
+
+# Secrets
+.env
